@@ -25,8 +25,8 @@ I loved you, Hani. I really did. And I hope you know that.`,
   songArtist: "Arash Buana",
   songUrl: "https://youtu.be/5oDvBR_HAKI?si=sJeeREvtNLjT3rL0",
   photos: [
-    { src: "assets/photos/kenangan-1.jpeg", caption: "Salah satu kenangan favorit." },
-    { src: "assets/photos/kenangan-2.jpeg", caption: "Momen indah yang ingin selalu diingat." },
-    { src: "assets/photos/kenangan-3.jpeg", caption: "Senyum yang selalu bikin kangen." }
+    { src: "assets/photos/hani1.jpg", caption: "Salah satu kenangan favorit." },
+    { src: "assets/photos/hani2.jpg", caption: "Momen indah yang ingin selalu diingat." },
+    { src: "assets/photos/hani3.jpg", caption: "Senyum yang selalu bikin kangen." }
   ]
 };
