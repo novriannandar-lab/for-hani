@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f8eee5">
+  <meta name="description" content="Sebuah surat kecil, dibuat khusus untuk Hani.">
+  <title>For Hani, With Love</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#home"><span class="brand-mark">✿</span><span>little things, <i>for you</i></span></a>
+    <button class="sound-toggle" id="soundToggle" aria-label="Musik">♫ <span>Music</span></button>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span></span> A LITTLE CORNER OF THE INTERNET</p>
+        <h1>For you,<br><em>Hani.</em></h1>
+        <p class="hero-sub">Ada hal-hal yang rasanya lebih baik disimpan dalam sebuah surat. Jadi, aku buatkan satu tempat kecil untuk semuanya.</p>
+        <button class="primary-btn" id="openLetter">Buka suratmu <span>↗</span></button>
+        <p class="tiny-note">dibuat dengan banyak rasa sayang ♡</p>
+      </div>
+      <div class="hero-art reveal">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="hero-card">
+          <div class="card-top"><span>PRIVATE LETTER</span><span>№ 001</span></div>
+          <div class="envelope">
+            <div class="envelope-paper"><span>dear Hani,</span><small>there's something<br>I'd like you to know.</small></div>
+            <div class="envelope-flap"></div><div class="seal">♡</div>
+          </div>
+          <p class="hero-card-caption">a letter from Rian</p>
+        </div>
+        <span class="floating flower flower-a">✿</span><span class="floating flower flower-b">✽</span>
+        <span class="floating heart">♡</span>
+      </div>
+      <a class="scroll-cue" href="#letter">SCROLL TO EXPLORE <span>↓</span></a>
+    </section>
+
+    <section class="intro-strip">
+      <span>NOT JUST A WEBSITE</span><i>✳</i><span>A SMALL COLLECTION OF MEMORIES</span><i>✳</i><span>MADE FOR HANI</span>
+    </section>
+
+    <section class="section letter-section" id="letter">
+      <div class="section-heading reveal"><p class="eyebrow">01 — THE LETTER</p><h2>Some words,<br><em>just for you.</em></h2><p>Take your time. Read it whenever you feel like it.</p></div>
+      <article class="letter-paper reveal">
+        <div class="paper-top"><span>✿</span><span>YOGYAKARTA · WITH LOVE</span><span>♡</span></div>
+        <p class="letter-date" id="letterDate">A note for you</p>
+        <h3 id="letterTitle">To my favorite person, Hani.</h3>
+        <div class="letter-body" id="letterBody"></div>
+        <p class="signature">With love, <span id="senderSign">Rian</span> ♡</p>
+        <div class="paper-stamp">FOR<br>HANI</div>
+      </article>
+    </section>
+
+    <section class="section memories-section" id="memories">
+      <div class="section-heading centered reveal"><p class="eyebrow">02 — LITTLE MOMENTS</p><h2>Uncover our <em>memories.</em></h2><p>Setiap foto sengaja disembunyikan. Gosok perlahan untuk membuka kenangannya.</p></div>
+      <div class="memory-grid" id="memoryGrid">
+        <div class="memory-placeholder"><span>✿</span><p>Tambahkan foto kalian</p><small>Masukkan foto ke folder assets/photos</small></div>
+        <div class="memory-placeholder"><span>♡</span><p>Every little moment</p><small>will find its place here.</small></div>
+        <div class="memory-placeholder"><span>✧</span><p>Our kind of story</p><small>one memory at a time.</small></div>
+      </div>
+      <p class="section-footnote">Gesek atau gosok permukaan foto dengan jari sampai kenangannya terbuka ♡</p>
+    </section>
+
+    <section class="quote-band">
+      <span class="quote-mark">“</span>
+      <p>Some people make ordinary days<br>feel a little more <em>beautiful.</em></p>
+      <span class="quote-credit">— A THOUGHT FOR HANI</span>
+    </section>
+
+    <section class="section bouquet-section" id="bouquet">
+      <div class="bouquet-copy reveal"><p class="eyebrow">03 — A LITTLE GIFT</p><h2>A bouquet,<br><em>for you.</em></h2><p>Buket kecil ini mungkin nggak bisa menggantikan bunga sungguhan, tapi semoga bisa menyampaikan sedikit rasa yang ingin aku kasih.</p><button class="outline-btn" id="bloomBtn">Make it bloom <span>✿</span></button></div>
+      <div class="bouquet-stage reveal" id="bouquetStage"><div class="bouquet-glow"></div><div class="bouquet-art" aria-label="Ilustrasi buket bunga"><span class="stem stem1"></span><span class="stem stem2"></span><span class="stem stem3"></span><span class="wrap"></span><span class="ribbon"></span><span class="rose rose1">✿</span><span class="rose rose2">✿</span><span class="rose rose3">✿</span><span class="tiny-bloom bloom1">✽</span><span class="tiny-bloom bloom2">✽</span></div><p class="bouquet-caption">a little something, just because ♡</p></div>
+    </section>
+
+    <section class="section playlist-section" id="song">
+      <div class="section-heading reveal"><p class="eyebrow">04 — OUR SOUNDTRACK</p><h2>Press play,<br><em>think of us.</em></h2></div>
+      <div class="song-card reveal"><div class="vinyl"><div class="vinyl-center">♡</div></div><div class="song-info"><span class="eyebrow">A SONG FOR YOU</span><h3 id="songTitle">A song that reminds me of you</h3><p id="songArtist">Add your favorite song in config.js</p><a id="songLink" href="#" target="_blank" rel="noopener">Listen to the song ↗</a></div><span class="song-note">♫</span></div>
+      <div class="song-player" id="youtubePlayer" hidden></div>
+      <p class="section-footnote">Tekan tombol play pada pemutar untuk mendengarkan lagu tanpa meninggalkan halaman ini. Jika pemutar tidak tersedia, gunakan tautan YouTube di atas.</p>
+    </section>
+
+    <section class="final-note">
+      <div class="final-inner reveal"><span class="final-flower">✿</span><p class="eyebrow">ONE LAST THING</p><h2>Whenever you need<br>a reminder, <em>come back here.</em></h2><p>Halaman kecil ini akan selalu punya tempat untukmu.</p><a href="#home" class="back-top">Back to the beginning ↑</a></div>
+    </section>
+  </main>
+  <footer><span>MADE WITH ♡ BY <b id="footerSender">RIAN</b></span><span>THIS LITTLE SPACE IS FOR HANI</span></footer>
+
+  <div class="toast" id="toast" role="status"></div>
+  <audio id="bgAudio" loop></audio>
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
